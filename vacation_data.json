@@ -1,6 +1,11 @@
 {
     "월요일": [
         {
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },
+        {
             "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
@@ -25,7 +30,6 @@
             "activity": "공부하기",
             "done": false
         },
-        
         {
             "time": "12:00",
             "activity": "점심 식사",
@@ -40,159 +44,362 @@
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "18:30",
             "activity": "공부하기",
             "done": false
-        }
+        },
         {
             "time": "22:00",
             "activity": "집가기",
             "done": false
-        }
+        },
         {
             "time": "23:30",
-            "activity": "취침",
+            "activity": "공부하기, 오늘 자습한거 복습하기,",
             "done": false
         }
     ],
     "화요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },
+        {
+            "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "06:20",
             "activity": "아침 식사",
             "done": false
         },
-        
+        {
+            "time": "06:50",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "07:50",
+            "activity": "자습실 가기",
+            "done": false
+        },
+        {
+            "time": "08:40",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "12:00",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "12:30",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
+            "done": false
+        },
+        {
+            "time": "18:30",
+            "activity": "공부하기",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "집가기",
+            "done": false
+        },
+        {
+            "time": "23:30",
+            "activity": "공부하기. 오늘 자습한거 복습하기",
             "done": false
         }
     ],
     "수요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },
+        {
+            "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "06:20",
             "activity": "아침 식사",
             "done": false
         },
-       
+        {
+            "time": "06:50",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "07:50",
+            "activity": "자습실 가기",
+            "done": false
+        },
+        {
+            "time": "08:40",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "12:00",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "12:30",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
+            "done": false
+        },
+        {
+            "time": "18:30",
+            "activity": "공부하기",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "집가기",
+            "done": false
+        },
+        {
+            "time": "23:30",
+            "activity": "공부하기, 오늘 자습한거 복습하기",
             "done": false
         }
     ],
     "목요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },        
+        {
+            "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
         },
-       
+        {
+            "time": "06:20",
+            "activity": "아침 식사",
+            "done": false
+        },
+        {
+            "time": "06:50",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "07:50",
+            "activity": "자습실 가기",
+            "done": false
+        },
+        {
+            "time": "08:40",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "12:00",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "12:30",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
+            "done": false
+        },
+        {
+            "time": "18:30",
+            "activity": "공부하기",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "집가기",
+            "done": false
+        },
+        {
+            "time": "23:30",
+            "activity": "공부하기, 오늘 자습한거 복습하기",
             "done": false
         }
     ],
     "금요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },        
+        {
+            "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "06:20",
             "activity": "아침 식사",
             "done": false
         },
-        
+        {
+            "time": "06:50",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "07:50",
+            "activity": "자습실 가기",
+            "done": false
+        },
+        {
+            "time": "08:40",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "12:00",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "12:30",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
+            "done": false
+        },
+        {
+            "time": "18:30",
+            "activity": "공부하기",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "집가기",
+            "done": false
+        },
+        {
+            "time": "23:30",
+            "activity": "공부하기, 오늘 자습한거 복습하기",
             "done": false
         }
     ],
     "토요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },        
+        {
+            "time": "06:50",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "07:40",
+            "activity": "출근하기",
+            "done": false
+        },
+        {
+            "time": "08:50",
             "activity": "아침 식사",
             "done": false
         },
-        
         {
-            "time": "12:00",
+            "time": "11:30",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "11:50",
+            "activity": "일하기",
+            "done": false
+        },
+        {
+            "time": "17:30",
+            "activity": "저녁 식사",
+            "done": false
+        },
         {
             "time": "18:00",
-            "activity": "저녁 식사",
+            "activity": "퇴근 하기",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "휴식",
             "done": false
         }
     ],
     "일요일": [
         {
-            "time": "07:30",
+            "time": "00:30",
+            "activity": "취침",
+            "done": false
+        },
+        {
+            "time": "06:50",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "07:40",
+            "activity": "출근하기",
+            "done": false
+        },
+        {
+            "time": "08:50",
             "activity": "아침 식사",
             "done": false
         },
-       
         {
-            "time": "12:00",
+            "time": "11:30",
             "activity": "점심 식사",
             "done": false
         },
-       
+        {
+            "time": "11:50",
+            "activity": "일하기",
+            "done": false
+        },
+        {
+            "time": "17:30",
+            "activity": "저녁 식사",
+            "done": false
+        },
         {
             "time": "18:00",
-            "activity": "저녁 식사",
+            "activity": "퇴근 하기",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "휴식",
             "done": false
         }
     ]
