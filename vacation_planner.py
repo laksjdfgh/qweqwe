@@ -99,8 +99,7 @@ div.stButton > button {
 [data-testid="stMetricValue"] { color: red; }
 </style>
 <div class="hero">
-  <h1>2027 Feb</h1>
-  <p>Scheduler</p>
+  <h1>2027 Feb Scheduler</h1>
 </div>
 """, unsafe_allow_html=True)
 
