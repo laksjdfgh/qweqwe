@@ -100,7 +100,7 @@ div.stButton > button {
 </style>
 <div class="hero">
   <h1>2027 Feb</h1>
-  <p>Scheduler {color=#ffffff}</p>
+  <p>Scheduler</p>
 </div>
 """, unsafe_allow_html=True)
 
