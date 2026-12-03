@@ -1,13 +1,28 @@
 {
     "월요일": [
         {
-            "time": "07:30",
+            "time": "05:30",
             "activity": "기상 및 세면",
             "done": false
         },
         {
-            "time": "08:00",
+            "time": "06:20",
             "activity": "아침 식사",
+            "done": false
+        },
+        {
+            "time": "06:50",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "07:50",
+            "activity": "자습실 가기",
+            "done": false
+        },
+        {
+            "time": "08:40",
+            "activity": "공부하기",
             "done": false
         },
         
@@ -16,10 +31,29 @@
             "activity": "점심 식사",
             "done": false
         },
-        
+        {
+            "time": "12:30",
+            "activity": "공부하기",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
+            "done": false
+        }
+        {
+            "time": "18:30",
+            "activity": "공부하기",
+            "done": false
+        }
+        {
+            "time": "22:00",
+            "activity": "집가기",
+            "done": false
+        }
+        {
+            "time": "23:30",
+            "activity": "취침",
             "done": false
         }
     ],
